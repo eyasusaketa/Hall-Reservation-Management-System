@@ -26,7 +26,7 @@ This repository provides an overview and documentation of the project.
 
 For access to the source code, collaboration, licensing, or technical inquiries, please contact the project owner.
 
-**Contact:** [your-email@example.com](mailto\:your-email@example.com)
+**Contact:** [eyasusaketa@gmail.com](mailto\:eyasusaketa@gmail.com)
 
 © 2026 All Rights Reserved.
 
